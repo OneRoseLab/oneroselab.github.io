@@ -49,6 +49,7 @@ box-shadow:0 6px 18px rgba(122,78,52,.14);transition:transform .15s ease,box-sha
 .card:hover{transform:translateY(-3px) rotate(0deg)!important;box-shadow:0 10px 24px rgba(122,78,52,.20);color:var(--ink)}
 .card img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
 .card b{display:block;margin-top:8px;text-align:center;font:700 23px/1.1 "Caveat",cursive}
+.card i.en{display:block;margin:1px 0 3px;text-align:center;font:600 14px/1.25 "Fraunces",Georgia,serif;font-style:normal;color:var(--ink-soft)}
 .card span{display:block;text-align:center;font-size:13px;font-weight:600;color:var(--ink-soft)}
 .steps3{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:22px;text-align:center}
 .steps3>div{display:flex;flex-direction:column;align-items:center;gap:10px}
